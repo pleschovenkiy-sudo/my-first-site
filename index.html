@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Личная панель запуска</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">AI Цех / первый личный проект</p>
+        <h1>Личная панель запуска</h1>
+        <p class="lead">
+          Небольшая страница, которая помогает держать перед глазами цель,
+          следующие шаги и текущий статус проекта.
+        </p>
+      </section>
+
+      <section class="panel about">
+        <h2>Коротко обо мне</h2>
+        <p>
+          Я начинаю путь в создании web-проектов и учусь собирать понятные
+          цифровые инструменты: сначала простые, потом все более полезные.
+        </p>
+      </section>
+
+      <section class="panel goal">
+        <h2>Моя цель на AI Цех</h2>
+        <p>
+          Научиться превращать идеи в рабочие прототипы: описывать задачу,
+          создавать страницу, проверять результат и постепенно улучшать проект.
+        </p>
+      </section>
+
+      <section class="panel steps">
+        <h2>3 следующих шага</h2>
+        <ol>
+          <li>Понять, какие блоки нужны на странице.</li>
+          <li>Добавить свой текст и сделать дизайн аккуратнее.</li>
+          <li>Научиться запускать проект локально и проверять изменения.</li>
+        </ol>
+      </section>
+
+      <section class="panel status-card">
+        <div>
+          <h2>Статус проекта</h2>
+          <p id="statusText">Черновик: первая версия собрана.</p>
+        </div>
+        <button id="statusToggle" type="button" aria-pressed="false">
+          Отметить как запущено
+        </button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
